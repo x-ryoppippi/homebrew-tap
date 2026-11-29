@@ -13,10 +13,13 @@ cask "dupin@nightly" do
   depends_on macos: ">= :sonoma"
 
   app "Dupin.app"
+  binary "#{appdir}/Dupin.app/Contents/MacOS/dupin"
 
   zap trash: [
     "~/.config/dupin",
     "~/Library/Application Support/Dupin",
+    "~/Library/Caches/Dupin",
     "~/Library/Logs/Dupin",
+    "~/Library/Preferences/app.dupin.Dupin.plist",
   ]
 end
