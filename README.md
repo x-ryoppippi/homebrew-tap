@@ -5,3 +5,9 @@ The Dupin casks moved to [dupinapp/homebrew-tap](https://github.com/dupinapp/hom
 ```sh
 brew install --cask dupinapp/tap/dupin@nightly
 ```
+
+## Device Switcher
+
+```sh
+brew install --cask x-ryoppippi/tap/device-switcher@nightly
+```
