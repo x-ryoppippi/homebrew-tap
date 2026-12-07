@@ -10,7 +10,7 @@ cask "device-switcher@nightly" do
   disable! date: "2026-12-07", because: :discontinued, replacement_cask: "patchbay@nightly"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Device Switcher.app"
 
