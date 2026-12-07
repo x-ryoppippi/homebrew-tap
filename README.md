@@ -6,6 +6,14 @@ The Dupin casks moved to [dupinapp/homebrew-tap](https://github.com/dupinapp/hom
 brew install --cask dupinapp/tap/dupin@nightly
 ```
 
+## Patchbay
+
+```sh
+brew install --cask x-ryoppippi/tap/patchbay
+```
+
+For nightly builds, install `x-ryoppippi/tap/patchbay@nightly` instead.
+
 ## Device Switcher
 
 ```sh

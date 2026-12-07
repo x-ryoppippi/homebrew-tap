@@ -7,6 +7,7 @@ cask "patchbay@nightly" do
   desc "Menu bar router for audio devices and display controls"
   homepage "https://github.com/x-ryoppippi/patchbay"
 
+  conflicts_with cask: "patchbay"
   depends_on arch: :arm64
   depends_on macos: :tahoe
 
