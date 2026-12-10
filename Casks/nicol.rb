@@ -1,6 +1,6 @@
 cask "nicol" do
-  version "0.1.0"
-  sha256 "d6475ab1971f96550c5c9a0ba0371df1fa57ae58d77048c239e180965f040ecf"
+  version "1.0.0"
+  sha256 "899ff1dd552d48063d911e103ff955095c3edfcc9d46676674949bfe883063b2"
 
   url "https://github.com/x-ryoppippi/nicol/releases/download/v#{version}/Nicol-macos-arm64.zip"
   name "Nicol"
