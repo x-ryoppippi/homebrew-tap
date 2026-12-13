@@ -1,6 +1,6 @@
 cask "nicol" do
   version "1.0.0"
-  sha256 "899ff1dd552d48063d911e103ff955095c3edfcc9d46676674949bfe883063b2"
+  sha256 "3202ac18468dd359ac4dbbb5741a23e7464e6b2d0708d89ecc712002cbf6bc99"
 
   url "https://github.com/x-ryoppippi/nicol/releases/download/v#{version}/Nicol-macos-arm64.zip"
   name "Nicol"
@@ -12,6 +12,7 @@ cask "nicol" do
     strategy :github_latest
   end
 
+  conflicts_with cask: "nicol@nightly"
   depends_on arch: :arm64
   depends_on macos: ">= :ventura"
 
